@@ -1,6 +1,6 @@
 # 3DO Storage Manager
 
-<img width="165" align="right" src="disc.png">A patch to force English on the 3DO's "Storage Manager" (メモリー管理) disc, version 2.1. The original disc already includes English, but switches to Japanese when used on a Japanese console.
+<img width="165" align="right" src="disc.png">A patch to force English on the "3DO Storage Manager" (メモリー管理) disc, version 2.1. The original disc already includes English, but switches to Japanese when used on a Japanese console.
 
 The purpose of this patch is to give English speakers a convenient disc image for managing their 3DO save data, no matter which console they own. It can be used with an ODE that doesn't have a built-in storage manager (e.g., MNEMO's ODEs), or burned to a CD-R.
 
